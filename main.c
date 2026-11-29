@@ -21,17 +21,17 @@ int main()
 
     for(int i = 0; i <= n -1; i++)
     {
-    *(b + sizeof(int) * i) = rand() % m;
+        *(b + i) = rand() % m;
     }
 
     for(int i = 0; i <= n - 1; i++)
     {
-        printf("%d ", *(b + sizeof(int) * i));
+        printf("%d ", *(b + i));
     }
     printf("\nOutput 2:\n");
     for(int i = 0; i < n ;i++) 
     {
-        if((*(b + sizeof(int)  * i)) < t) {
+        if((*(b + i)) < t) {
             printf("%d ", i + 1);
         }
 
