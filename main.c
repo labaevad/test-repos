@@ -15,10 +15,10 @@ int main()
     mas[2] = 7;
     mas[2] = 7;
     mas[2] = 7;
-    mas[2] = 7;
+    mas[9] = 7;
     printf("%d\n", mas[0]);
     printf("%d\n", mas[1]);
-    printf("%d\n", mas[2]);
+    printf("%d\n", mas[3]);
     i = 0;
     while (i < 6)
     {
