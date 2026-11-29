@@ -1,1 +1,1 @@
-fcgjfgyhjxyxrfktxtkykcxgtfygchk ym`
+Kakyto rabochi cod
